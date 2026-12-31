@@ -791,6 +791,7 @@ LANGUAGES = [
     ("sk", "Slovak"),
     ("sl", "Slovenian"),
     ("nb", "Norwegian Bokmål"),
+    ("fi", "Finnish"),
 ]
 
 PROJECT_PATH = os.path.dirname(os.path.abspath(__file__))

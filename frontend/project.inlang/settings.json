@@ -29,7 +29,8 @@
 		"et",
 		"sk",
 		"sl",
-		"nb"
+		"nb",
+		"fi"
 	],
 	"modules": [
 		"./node_modules/@inlang/plugin-message-format/dist/index.js",
