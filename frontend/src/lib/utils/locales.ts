@@ -112,6 +112,10 @@ export const LOCALE_MAP = {
 	nb: {
 		name: 'norwegian',
 		flag: '🇳🇴'
+	},
+	fi: {
+		name: 'finnish',
+		flag: '🇫🇮'
 	}
 };
 
@@ -143,7 +147,8 @@ export const language: any = {
 	estonian: m.estonian(),
 	slovak: m.slovak(),
 	slovenian: m.slovenian(),
-	norwegian: m.norwegian()
+	norwegian: m.norwegian(),
+	finnish: m.finnish()
 };
 
 export const defaultLangLabels = {
@@ -174,7 +179,8 @@ export const defaultLangLabels = {
 	et: 'Eesti',
 	sk: 'Slovenčina',
 	sl: 'Slovenščina',
-	nb: 'Norsk bokmål'
+	nb: 'Norsk bokmål',
+	fi: 'Suomi'
 };
 
 /** Turn the backend's {code: name} language map into picker options, labelled

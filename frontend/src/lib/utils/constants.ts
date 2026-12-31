@@ -234,6 +234,7 @@ export const LOCALE_DISPLAY_MAP = {
 	sk: '🇸🇰 Slovenčina',
 	sl: '🇸🇮 Slovenščina',
 	nb: '🇳🇴 Norsk bokmål',
+	fi: '🇫🇮 Suomi',
 	hu: '🇭🇺 Magyar'
 };
 

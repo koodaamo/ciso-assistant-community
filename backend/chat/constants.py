@@ -79,4 +79,5 @@ LANG_MAP = {
     "ko": "Korean",
     "nb": "Norwegian Bokmål",
     "hu": "Hungarian",
+    "fi": "Finnish",
 }
